@@ -22,7 +22,7 @@ The objective of this assignment is to predict employee attrition (whether an em
 **IBM HR Analytics Employee Attrition & Performance Dataset** (Kaggle)
 https://www.kaggle.com/datasets/pavansubhasht/ibm-hranalytics-attrition-dataset
 
-> Note: The dataset is not included in this repository. Please download it directly from the Kaggle link above and place it in the project directory before running the notebook.
+
 
 ---
 
